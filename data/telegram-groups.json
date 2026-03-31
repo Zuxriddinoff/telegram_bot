@@ -1,0 +1,43 @@
+{
+  "groups": [
+    {
+      "chatId": "-1003893397798",
+      "title": "Beepost",
+      "type": "supergroup",
+      "addedAt": "2026-03-31T06:47:49.385Z",
+      "approvalStatus": "approved",
+      "approvedAt": "2026-03-31T06:47:49.385Z"
+    },
+    {
+      "chatId": "-5127835505",
+      "title": "bot",
+      "type": "group",
+      "addedAt": "2026-03-31T06:47:49.597Z",
+      "approvalStatus": "approved",
+      "approvedAt": "2026-03-31T06:47:49.597Z"
+    },
+    {
+      "chatId": "-5263197998",
+      "title": "bot",
+      "type": "group",
+      "addedAt": "2026-03-31T06:47:49.829Z",
+      "approvalStatus": "approved",
+      "approvedAt": "2026-03-31T06:47:49.829Z"
+    },
+    {
+      "chatId": "-5245276819",
+      "title": "bot3",
+      "type": "group",
+      "addedAt": "2026-03-31T06:59:34.490Z",
+      "approvalStatus": "approved",
+      "approvedAt": "2026-03-31T06:59:34.490Z"
+    },
+    {
+      "chatId": "-5189396713",
+      "title": "Secret chat uzkiy🤫",
+      "type": "group",
+      "addedAt": "2026-03-31T07:14:38.109Z",
+      "approvalStatus": "pending"
+    }
+  ]
+}
